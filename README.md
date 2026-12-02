@@ -35,9 +35,3 @@ curl -X POST localhost:8080/bookings \
 - Request bodies are limited to 1 MB and unknown JSON fields are rejected.
 - The server has read and write timeouts and shuts down cleanly on SIGINT or SIGTERM.
 - Routing uses the method and path patterns added in Go 1.22, so no router library is needed.
-
-## Not done yet
-
-- Data is lost on restart. The next step is a SQL database behind the same `Store` methods.
-- No authentication.
-- The Dockerfile has not been built or tested yet.
