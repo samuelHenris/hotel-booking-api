@@ -2,8 +2,6 @@
 
 A small REST API in Go for listing hotel rooms and managing bookings. It uses only the standard library (Go 1.22 or newer) and keeps its data in memory, so there is nothing to install or configure.
 
-This is a first Go project, built with AI assistance (Claude) as a way to learn the language.
-
 ## What it does
 
 | Method | Path | Result |
